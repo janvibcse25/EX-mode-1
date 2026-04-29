@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Architecture - Project Showcase</title>
+</head>
+<body bgcolor="#121212" text="#ffffff">
+  <table width="100%" bgcolor="#000000" cellpadding="15">
+<tr align="center">
+<td>
+<a href="#home" style="color:#e0a96d;">Home</a> |
+<a href="#projects" style="color:#e0a96d;">Projects</a> |
+<a href="#footer" style="color:#e0a96d;">Contact</a>
+</td>
+</tr>
+</table>
+
+    <table width="100%" bgcolor="#000000" cellpadding="40" border="0">
+        <tr>
+            <td align="center">
+                <font color="#e0a96d" size="7" face="Georgia"><b>✦ Forma ARCHITECTS ✦</b></font><br><br>
+                <font color="#aaaaaa" size="4" face="Arial">Designing the Future, Today.</font>
+            </td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <table width="90%" align="center" border="0">
+        <tr>
+            <td>
+                <h2><font face="Arial" color="#e0a96d">Our Signature Projects</font></h2>
+                <hr color="#333333" size="1">
+                <p><font face="Arial" color="#888888"><i>(Scroll right to explore our portfolio)</i></font></p>
+
+                <table border="1" bordercolor="#333333" cellpadding="25" cellspacing="0" bgcolor="#1a1a1a" width="1900">
+                    <tr align="center">
+                        
+                        <td width="600">
+                            <h3><font face="Arial" color="#ffffff">The Glass Mansion</font></h3>
+                            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=550&h=350&fit=crop" width="550" height="350" alt="Real Mansion Exterior"><br><br>
+                            <button onclick="document.getElementById('modal1').showModal()"><font size="4"><b>✦ View Details ✦</b></font></button>
+                        </td>
+
+                        <td width="600">
+                            <h3><font face="Arial" color="#ffffff">Apex Corporate Tower</font></h3>
+                            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=550&h=350&fit=crop" width="550" height="350" alt="Real Corporate Tower"><br><br>
+                            <button onclick="document.getElementById('modal2').showModal()"><font size="4"><b>✦ View Details ✦</b></font></button>
+                        </td>
+
+                        <td width="600">
+                            <h3><font face="Arial" color="#ffffff">Modernist Retreat</font></h3>
+                            <img src="https://images.pexels.com/photos/1115804/pexels-photo-1115804.jpeg" width="550" height="350" alt="Real Modern Architecture"><br><br>
+                            <button onclick="document.getElementById('modal3').showModal()"><font size="4"><b>✦ View Details ✦</b></font></button>
+                        </td>
+
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        
+    </table>
+
+    <br><br><br>
+
+    <dialog id="modal1" bgcolor="#1a1a1a">
+        <table width="800" cellpadding="25" border="0" bgcolor="#1a1a1a">
+            <tr bgcolor="#000000">
+                <td><font color="#e0a96d" size="5" face="Georgia"><b>✦ The Glass Mansion</b></font></td>
+            </tr>
+            <tr>
+                <td>
+                    <center>
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=350&h=250&fit=crop" alt="Real Interior 1">
+                        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=350&h=250&fit=crop" alt="Real Interior 2">
+                    </center>
+                    <br><br>
+                    <font face="Arial" color="#ffffff">
+                        <table border="1" bordercolor="#444444" cellpadding="12" width="100%" cellspacing="0">
+                            <tr><td width="30%" bgcolor="#222222"><b>Style:</b></td><td>Contemporary Minimalist</td></tr>
+                            <tr><td bgcolor="#222222"><b>Location:</b></td><td>Beverly Hills</td></tr>
+                            <tr><td bgcolor="#222222"><b>Overview:</b></td><td>A sprawling 10,000 sq ft estate blending natural stone with floor-to-ceiling glass to create a seamless indoor-outdoor experience.</td></tr>
+                        </table>
+                    </font>
+                    <br><br>
+                    <center>
+                        <form method="dialog"><button><font size="4" color="#d32f2f"><b>✕ Close Gallery</b></font></button></form>
+                    </center>
+                </td>
+            </tr>
+        </table>
+    </dialog>
+
+    <dialog id="modal2" bgcolor="#1a1a1a">
+        <table width="800" cellpadding="25" border="0" bgcolor="#1a1a1a">
+            <tr bgcolor="#000000">
+                <td><font color="#e0a96d" size="5" face="Georgia"><b>✦ Apex Corporate Tower</b></font></td>
+            </tr>
+            <tr>
+                <td>
+                    <center>
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=700&h=300&fit=crop" alt="Real Office Interior">
+                    </center>
+                    <br><br>
+                    <font face="Arial" color="#ffffff">
+                        <table border="1" bordercolor="#444444" cellpadding="12" width="100%" cellspacing="0">
+                            <tr><td width="30%" bgcolor="#222222"><b>Style:</b></td><td>High-Tech Corporate</td></tr>
+                            <tr><td bgcolor="#222222"><b>Location:</b></td><td>Downtown Metropolis</td></tr>
+                            <tr><td bgcolor="#222222"><b>Overview:</b></td><td>Award-winning 80-story skyscraper featuring sustainable architecture and an open-concept collaborative workspace.</td></tr>
+                        </table>
+                    </font>
+                    <br><br>
+                    <center>
+                        <form method="dialog"><button><font size="4" color="#d32f2f"><b>✕ Close Gallery</b></font></button></form>
+                    </center>
+                </td>
+            </tr>
+        </table>
+    </dialog>
+
+    <dialog id="modal3" bgcolor="#1a1a1a">
+        <table width="800" cellpadding="25" border="0" bgcolor="#1a1a1a">
+            <tr bgcolor="#000000">
+                <td><font color="#e0a96d" size="5" face="Georgia"><b>✦ Modernist Retreat</b></font></td>
+            </tr>
+            <tr>
+                <td>
+                    <center>
+                        <img src="https://images.unsplash.com/photo-1558442074-3c19857bc1dc?w=700&h=300&fit=crop" alt="Real Modern Interior">
+                    </center>
+                    <br><br>
+                    <font face="Arial" color="#ffffff">
+                        <table border="1" bordercolor="#444444" cellpadding="12" width="100%" cellspacing="0">
+                            <tr><td width="30%" bgcolor="#222222"><b>Style:</b></td><td>Brutalist & Modern</td></tr>
+                            <tr><td bgcolor="#222222"><b>Location:</b></td><td>Swiss Alps</td></tr>
+                            <tr><td bgcolor="#222222"><b>Overview:</b></td><td>A breathtaking retreat built into the mountainside, utilizing exposed concrete and warm wood accents.</td></tr>
+                        </table>
+                    </font>
+                    <br><br>
+                    <center>
+                        <form method="dialog"><button><font size="4" color="#d32f2f"><b>✕ Close Gallery</b></font></button></form>
+                    </center>
+                </td>
+            </tr>
+        </table>
+    </dialog>
+
+
+    <footer id="footer" style="background-color:#000000; text-align:center; padding:20px;">
+    
+    <font color="#e0a96d" size="4" face="Georgia"><b> Forma ARCHITECTS </b></font><br><br>
+    
+    <font size="3" face="Arial">
+        <a href="#home" style="color: #aaaaaa; text-decoration: none;">🏠 Back to Top</a> &nbsp; | &nbsp; 
+        <a href="#projects" style="color: #aaaaaa; text-decoration: none;">🏢 View Projects</a> &nbsp; | &nbsp; 
+        <a href="mailto:contact@forma.com" style="color: #aaaaaa; text-decoration: none;">✉️ Contact Us</a>
+    </font>
+
+    <br><br>
+
+    <font color="#555555" size="2" face="Arial">
+        © 2026 Forma Architects. All rights reserved.
+    </font>
+</footer>
+
+
+</body>
+</html>
